@@ -1,0 +1,17 @@
+{
+  "name": "lupeno",
+  "displayName": "Lupeno",
+  "version": "1.0.0",
+  "description": "Run your events on Lupeno from Claude: set up an event and its tickets, see how it sells, write to your guests and check them in at the door.",
+  "author": {
+    "name": "Eventee s.r.o.",
+    "email": "hello@lupeno.com",
+    "url": "https://lupeno.com"
+  },
+  "homepage": "https://lupeno.com/developers/guides/mcp",
+  "repository": "https://github.com/lupeno-com/claude-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://lupeno.com/privacy",
+  "license": "MIT",
+  "keywords": ["events", "ticketing", "registration", "attendees", "check-in"]
+}
