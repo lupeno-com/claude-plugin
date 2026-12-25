@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lupeno": {
+      "type": "http",
+      "url": "https://api.lupeno.com/mcp"
+    }
+  }
+}
